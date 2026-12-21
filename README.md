@@ -13,7 +13,7 @@ Software Engineer focused on building reliable, maintainable, and scalable appli
 
 ## Languages
 
-**TypeScript · Go · Java**
+**TypeScript · Rust · Go · Java**
 
 ## Focus
 
